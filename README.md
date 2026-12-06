@@ -2,6 +2,14 @@
 
 ContainerBar puts Apple's Linux containers in your Mac's menu bar. Click the box icon to see what's running, inspect a CPU spike, read a container's logs, or open a shell. If you keep containers on more than one drive, the same panel can show what's stored in each folder.
 
+## Download
+
+**[Download ContainerBar 1.0.0 for Apple silicon (ZIP)](https://github.com/bigwest60/ContainerBar/releases/download/v1.0.0/ContainerBar-1.0.0-macOS-arm64.zip)**
+
+Use an Apple silicon Mac running macOS 26 or later with Apple's `container` CLI installed. Unzip the download, drag **ContainerBar.app** into **Applications**, and open it.
+
+Version 1.0.0 is Developer ID signed and unnotarized, so macOS Gatekeeper may block the first launch.
+
 <img src="docs/images/containerbar-panel.png" width="460" alt="ContainerBar showing three running sample containers with CPU and memory usage, and one stopped container.">
 
 ## Install from source
