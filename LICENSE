@@ -1,0 +1,49 @@
+ContainerBar Source-Available License, Version 1.0
+
+Copyright (c) 2026 William Cropper
+
+1. Scope
+
+This license applies to the ContainerBar source code, compiled app, and
+accompanying documentation supplied under it (the "Software"). It also
+applies to copies and modified versions made under this license. Third-party
+materials retain their own licenses.
+
+2. Free use, modification, and sharing
+
+Subject to these terms, the copyright holder grants you a nonexclusive,
+worldwide, royalty-free license to use, copy, build, and modify the Software
+for personal use or for use within an organization, including a business.
+You may also distribute original or modified copies free of charge, subject
+to section 3. When sharing copies, include this license and the copyright
+notice, identify any changes you made, and preserve these terms for the
+ContainerBar material you distribute.
+
+3. Paid distribution
+
+Before selling, reselling, or licensing a copy of the Software for payment,
+you must obtain a separate written commercial agreement signed by you and
+the copyright holder. The same requirement applies when you supply a copy
+as part of a paid product, subscription, or service, even if the copy is
+described as free or has no separate price. This applies to source and
+binary copies, including modified or rebranded versions.
+
+The agreement must specify the fee or royalty payable to the copyright
+holder and the distribution it authorizes. No price or permission for paid
+distribution is implied by publication of the Software. Using ContainerBar
+internally to do paid work is permitted under section 2.
+
+4. Earlier MIT copies
+
+Commit 0ead0d64c65fb2dc39d8b65e56ae699a575e6130 was the last revision
+published under MIT. Rights already granted under MIT continue to apply to
+the material distributed under that license.
+
+5. Warranty and liability
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including warranties of merchantability, fitness for a particular
+purpose, and noninfringement. To the extent permitted by applicable law,
+the authors and copyright holders shall have no liability for any claim,
+damages, or other liability arising from the Software or its use, whether
+in contract, tort, or otherwise.
